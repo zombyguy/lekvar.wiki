@@ -56,3 +56,5 @@ For more syntactic features we refer to the [`.lkv` specification]('.lkv'%20spec
 ## Known problems, TODOs
 
 Currently, Lekvar is meant to be used in a read-only fashion, meaning values should not be modified, and the variable cannot be written to a file. Most places, these are enforced by raising a `NotImplementedError`.
+
+Advanced `configparser` features, such as converters or interpolation is not yet supported.
